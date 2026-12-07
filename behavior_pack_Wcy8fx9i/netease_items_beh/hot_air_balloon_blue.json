@@ -1,0 +1,16 @@
+{
+    "format_version":  "1.10",
+    "minecraft:item":  {
+                           "description":  {
+                                               "identifier":  "emomcemchxrqq:hot_air_balloon_blue",
+                                               "category":  "breezy"
+                                           },
+                           "components":  {
+                                              "minecraft:display_name":  {
+                                                                             "value":  "item.emomcemchxrqq:hot_air_balloon_blue.name"
+                                                                         },
+                                              "minecraft:max_stack_size":  1,
+                                              "minecraft:hand_equipped":  true
+                                          }
+                       }
+}

@@ -1,0 +1,20 @@
+{
+    "format_version": "1.8.0",
+    "render_controllers": {
+        "controller.render.hot_air_balloon": {
+            "arrays": {
+                "textures": {
+                    "Array.colors": [
+                        "Texture.color_0", "Texture.color_1", "Texture.color_2", "Texture.color_3",
+                        "Texture.color_4", "Texture.color_5", "Texture.color_6", "Texture.color_7",
+                        "Texture.color_8", "Texture.color_9", "Texture.color_10", "Texture.color_11",
+                        "Texture.color_12", "Texture.color_13", "Texture.color_14", "Texture.color_15"
+                    ]
+                }
+            },
+            "geometry": "Geometry.default",
+            "materials": [{"*": "Material.default"}],
+            "textures": ["Array.colors[query.variant]"]
+        }
+    }
+}

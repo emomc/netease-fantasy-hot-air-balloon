@@ -1,0 +1,80 @@
+{
+    "format_version": "1.21.40",
+    "minecraft:entity": {
+        "description": {
+            "identifier": "emomcemchxrqq:hot_air_balloon",
+            "is_spawnable": true,
+            "is_summonable": true,
+            "is_experimental": false
+        },
+        "component_groups": {
+            "breezy:litness_0": { "minecraft:mark_variant": { "value": 0 } },
+            "breezy:litness_1": { "minecraft:mark_variant": { "value": 1 } },
+            "breezy:litness_2": { "minecraft:mark_variant": { "value": 2 } },
+            "breezy:litness_3": { "minecraft:mark_variant": { "value": 3 } },
+            "breezy:litness_4": { "minecraft:mark_variant": { "value": 4 } },
+            "breezy:litness_5": { "minecraft:mark_variant": { "value": 5 } },
+            "breezy:destroyed": { "minecraft:instant_despawn": {} }
+        },
+        "components": {
+            "minecraft:type_family": {
+                "family": ["breezy_balloon", "vehicle", "mob"]
+            },
+            "minecraft:health": {
+                "value": 40,
+                "max": 40
+            },
+            "minecraft:variant": { "value": 1 },
+            "minecraft:mark_variant": { "value": 0 },
+            "minecraft:collision_box": {
+                "width": 1.4,
+                "height": 5.0
+            },
+            "minecraft:physics": {
+                "has_gravity": false,
+                "has_collision": true
+            },
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            },
+            "minecraft:movement": {
+                "value": 0.0
+            },
+            "minecraft:movement.basic": {},
+            "minecraft:rideable": {
+                "seat_count": 1,
+                "controlling_seat": 0,
+                "crouching_skip_interact": true,
+                "family_types": ["player", "mob"],
+                "interact_text": "action.interact.breezy.hot_air_balloon",
+                "seats": {
+                    "position": [0.0, 0.55, 0.0]
+                }
+            },
+            "minecraft:input_ground_controlled": {},
+            "minecraft:interact": {
+                "interactions": [
+                    {
+                        "on_interact": {
+                            "event": "breezy:interact",
+                            "target": "self"
+                        },
+                        "use_item": false,
+                        "interact_text": "action.interact.breezy.hot_air_balloon"
+                    }
+                ]
+            },
+            "minecraft:conditional_bandwidth_optimization": {}
+        },
+        "events": {
+            "minecraft:entity_spawned": {
+                "add": { "component_groups": ["breezy:litness_0"] }
+            },
+            "breezy:interact": {},
+            "breezy:destroy": {
+                "add": { "component_groups": ["breezy:destroyed"] }
+            }
+        }
+    }
+}

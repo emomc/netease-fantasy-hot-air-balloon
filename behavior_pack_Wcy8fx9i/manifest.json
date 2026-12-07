@@ -1,0 +1,23 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "幻想热气球（网易基岩附加包）",
+        "min_engine_version": [1, 21, 40],
+        "name": "幻想热气球行为包",
+        "uuid": "bef42501-9a92-4934-bbeb-6bd9cf5d93aa",
+        "version": [1, 0, 16]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "705534db-bccb-450d-96b1-e7e7a2dd5299",
+            "version": [1, 0, 16]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "1b249f9f-e585-46f7-a38c-615ddc48a846",
+            "version": [1, 0, 16]
+        }
+    ]
+}

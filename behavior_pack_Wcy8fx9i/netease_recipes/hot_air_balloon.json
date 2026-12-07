@@ -1,0 +1,17 @@
+{
+    "format_version": "1.20.10",
+    "minecraft:recipe_shaped": {
+        "description": { "identifier": "emomcemchxrqq:hot_air_balloon" },
+        "tags": ["crafting_table"],
+        "pattern": ["#W#", "L L", "O_O"],
+        "key": {
+            "#": { "item": "minecraft:orange_wool" },
+            "W": { "item": "minecraft:white_wool" },
+            "L": { "item": "minecraft:lead" },
+            "O": { "tag": "minecraft:planks" },
+            "_": { "tag": "minecraft:wooden_slabs" }
+        },
+        "unlock": { "context": "AlwaysUnlocked" },
+        "result": { "item": "emomcemchxrqq:hot_air_balloon", "count": 1 }
+    }
+}

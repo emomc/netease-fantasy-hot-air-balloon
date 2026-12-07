@@ -1,0 +1,57 @@
+{
+    "resource_pack_name": "breezy_netease",
+    "texture_name": "atlas.items",
+    "texture_data": {
+        "breezy_hot_air_balloon": {
+            "textures": "textures/items/hot_air_balloon"
+        },
+        "breezy_hot_air_balloon_white": {
+            "textures": "textures/items/hot_air_balloon_white"
+        },
+        "breezy_hot_air_balloon_orange": {
+            "textures": "textures/items/hot_air_balloon_orange"
+        },
+        "breezy_hot_air_balloon_magenta": {
+            "textures": "textures/items/hot_air_balloon_magenta"
+        },
+        "breezy_hot_air_balloon_light_blue": {
+            "textures": "textures/items/hot_air_balloon_light_blue"
+        },
+        "breezy_hot_air_balloon_yellow": {
+            "textures": "textures/items/hot_air_balloon_yellow"
+        },
+        "breezy_hot_air_balloon_lime": {
+            "textures": "textures/items/hot_air_balloon_lime"
+        },
+        "breezy_hot_air_balloon_pink": {
+            "textures": "textures/items/hot_air_balloon_pink"
+        },
+        "breezy_hot_air_balloon_gray": {
+            "textures": "textures/items/hot_air_balloon_gray"
+        },
+        "breezy_hot_air_balloon_light_gray": {
+            "textures": "textures/items/hot_air_balloon_light_gray"
+        },
+        "breezy_hot_air_balloon_cyan": {
+            "textures": "textures/items/hot_air_balloon_cyan"
+        },
+        "breezy_hot_air_balloon_purple": {
+            "textures": "textures/items/hot_air_balloon_purple"
+        },
+        "breezy_hot_air_balloon_blue": {
+            "textures": "textures/items/hot_air_balloon_blue"
+        },
+        "breezy_hot_air_balloon_brown": {
+            "textures": "textures/items/hot_air_balloon_brown"
+        },
+        "breezy_hot_air_balloon_green": {
+            "textures": "textures/items/hot_air_balloon_green"
+        },
+        "breezy_hot_air_balloon_red": {
+            "textures": "textures/items/hot_air_balloon_red"
+        },
+        "breezy_hot_air_balloon_black": {
+            "textures": "textures/items/hot_air_balloon_black"
+        }
+    }
+}

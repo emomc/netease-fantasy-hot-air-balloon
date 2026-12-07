@@ -1,0 +1,10 @@
+{
+    "category": [
+        {
+            "name": "breezy",
+            "labelText": "itemCategory.name.breezy",
+            "icon": "textures/items/hot_air_balloon",
+            "sort_by_identifier": false
+        }
+    ]
+}

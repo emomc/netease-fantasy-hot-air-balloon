@@ -1,0 +1,39 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "identifier": "emomcemchxrqq:hot_air_balloon",
+            "materials": {
+                "default": "entity_alphatest"
+            },
+            "textures": {
+                "color_0": "textures/entity/hot_air_balloon_0",
+                "color_1": "textures/entity/hot_air_balloon_1",
+                "color_2": "textures/entity/hot_air_balloon_2",
+                "color_3": "textures/entity/hot_air_balloon_3",
+                "color_4": "textures/entity/hot_air_balloon_4",
+                "color_5": "textures/entity/hot_air_balloon_5",
+                "color_6": "textures/entity/hot_air_balloon_6",
+                "color_7": "textures/entity/hot_air_balloon_7",
+                "color_8": "textures/entity/hot_air_balloon_8",
+                "color_9": "textures/entity/hot_air_balloon_9",
+                "color_10": "textures/entity/hot_air_balloon_10",
+                "color_11": "textures/entity/hot_air_balloon_11",
+                "color_12": "textures/entity/hot_air_balloon_12",
+                "color_13": "textures/entity/hot_air_balloon_13",
+                "color_14": "textures/entity/hot_air_balloon_14",
+                "color_15": "textures/entity/hot_air_balloon_15"
+            },
+            "geometry": {
+                "default": "geometry.HotAirBalloon"
+            },
+            "animations": {
+                "bob": "animation.hot_air_balloon.bob"
+            },
+            "scripts": {
+                "animate": ["bob"]
+            },
+            "render_controllers": ["controller.render.hot_air_balloon"]
+        }
+    }
+}
